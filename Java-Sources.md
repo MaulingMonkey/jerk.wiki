@@ -13,7 +13,7 @@ Zip archives containing:
 # Oracle
 
 * https://www.oracle.com/technetwork/java/javase/downloads/index.html (Modern 64-bit Java 13)
-* https://www.java.com/en/download/win10.jsp (32-bit Java 8: `JavaSetup8u231.exe`)
+* ~~https://www.java.com/en/download/win10.jsp~~ (32-bit Java 8: `JavaSetup8u231.exe`, but doesn't contain a java compiler)
 
 Zip archives:
 * jdk-13.0.1_windows-x64_bin\jdk-13.0.1\bin\server\jvm.dll `(x64 only)`
