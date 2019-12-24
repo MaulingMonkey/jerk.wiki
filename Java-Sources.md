@@ -32,3 +32,5 @@ Zip archives:
 | arm64     | [JDK](https://packages.debian.org/stretch/arm64/openjdk-8-jdk/filelist) [JRE](https://packages.debian.org/stretch/arm64/openjdk-8-jre-headless/filelist) | jre/lib/aarch64/server/libjvm.so  |
 | armel     | [JDK](https://packages.debian.org/stretch/armel/openjdk-8-jdk/filelist) [JRE](https://packages.debian.org/stretch/armel/openjdk-8-jre-headless/filelist) | jre/lib/arm/server/libjvm.so      |
 | armhf     | [JDK](https://packages.debian.org/stretch/armhf/openjdk-8-jdk/filelist) [JRE](https://packages.debian.org/stretch/armhf/openjdk-8-jre-headless/filelist) | jre/lib/arm/client/libjvm.so      |
+
+* Only armhf has a client JVM path, for whatever reason.
