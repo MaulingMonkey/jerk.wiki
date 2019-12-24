@@ -22,3 +22,13 @@ Zip archives:
 * Untested by me
 * https://adoptopenjdk.net/?variant=openjdk13&jvmVariant=hotspot
 * https://adoptopenjdk.net/archive.html?variant=openjdk13&jvmVariant=hotspot
+
+# Debian Packages
+
+| arch      | JDK                                                               | JRE                                                                       | libjvm.so                         |
+| --------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
+| x64       | https://packages.debian.org/stretch/amd64/openjdk-8-jdk/filelist  | https://packages.debian.org/stretch/amd64/openjdk-8-jre-headless/filelist | jre/lib/amd64/server/libjvm.so    |
+| x86       | https://packages.debian.org/stretch/i386/openjdk-8-jdk/filelist   | https://packages.debian.org/stretch/i386/openjdk-8-jre-headless/filelist  | jre/lib/i386/server/libjvm.so     |
+| arm64     | https://packages.debian.org/stretch/arm64/openjdk-8-jdk/filelist  | https://packages.debian.org/stretch/arm64/openjdk-8-jre-headless/filelist | jre/lib/aarch64/server/libjvm.so  |
+| armel     | https://packages.debian.org/stretch/armel/openjdk-8-jdk/filelist  | https://packages.debian.org/stretch/armel/openjdk-8-jre-headless/filelist | jre/lib/arm/server/libjvm.so      |
+| armhf     | https://packages.debian.org/stretch/armhf/openjdk-8-jdk/filelist  | https://packages.debian.org/stretch/armhf/openjdk-8-jre-headless/filelist | jre/lib/arm/client/libjvm.so      |
