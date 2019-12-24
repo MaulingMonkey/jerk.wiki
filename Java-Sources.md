@@ -25,10 +25,10 @@ Zip archives:
 
 # Debian Packages
 
-| arch      | JDK                                                               | JRE                                                                       | libjvm.so                         |
-| --------- | ----------------------------------------------------------------- | ------------------------------------------------------------------------- | --------------------------------- |
-| x64       | https://packages.debian.org/stretch/amd64/openjdk-8-jdk/filelist  | https://packages.debian.org/stretch/amd64/openjdk-8-jre-headless/filelist | jre/lib/amd64/server/libjvm.so    |
-| x86       | https://packages.debian.org/stretch/i386/openjdk-8-jdk/filelist   | https://packages.debian.org/stretch/i386/openjdk-8-jre-headless/filelist  | jre/lib/i386/server/libjvm.so     |
-| arm64     | https://packages.debian.org/stretch/arm64/openjdk-8-jdk/filelist  | https://packages.debian.org/stretch/arm64/openjdk-8-jre-headless/filelist | jre/lib/aarch64/server/libjvm.so  |
-| armel     | https://packages.debian.org/stretch/armel/openjdk-8-jdk/filelist  | https://packages.debian.org/stretch/armel/openjdk-8-jre-headless/filelist | jre/lib/arm/server/libjvm.so      |
-| armhf     | https://packages.debian.org/stretch/armhf/openjdk-8-jdk/filelist  | https://packages.debian.org/stretch/armhf/openjdk-8-jre-headless/filelist | jre/lib/arm/client/libjvm.so      |
+| arch      | 8                                                                                                                                                        | libjvm.so                         |
+| --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| x64       | [JDK](https://packages.debian.org/stretch/amd64/openjdk-8-jdk/filelist) [JRE](https://packages.debian.org/stretch/amd64/openjdk-8-jre-headless/filelist) | jre/lib/amd64/server/libjvm.so    |
+| x86       | [JDK](https://packages.debian.org/stretch/i386/openjdk-8-jdk/filelist)  [JRE](https://packages.debian.org/stretch/i386/openjdk-8-jre-headless/filelist)  | jre/lib/i386/server/libjvm.so     |
+| arm64     | [JDK](https://packages.debian.org/stretch/arm64/openjdk-8-jdk/filelist) [JRE](https://packages.debian.org/stretch/arm64/openjdk-8-jre-headless/filelist) | jre/lib/aarch64/server/libjvm.so  |
+| armel     | [JDK](https://packages.debian.org/stretch/armel/openjdk-8-jdk/filelist) [JRE](https://packages.debian.org/stretch/armel/openjdk-8-jre-headless/filelist) | jre/lib/arm/server/libjvm.so      |
+| armhf     | [JDK](https://packages.debian.org/stretch/armhf/openjdk-8-jdk/filelist) [JRE](https://packages.debian.org/stretch/armhf/openjdk-8-jre-headless/filelist) | jre/lib/arm/client/libjvm.so      |
