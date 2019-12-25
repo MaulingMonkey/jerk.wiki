@@ -16,3 +16,7 @@ sudo apt-get install openjdk-8-jre-headless
 ```
 
 Again, bug reports welcome.
+
+# Off the beaten trail
+
+If you're using a version of Java I haven't tried, `jerk` might not automatically find it.  Just set the `JAVA_HOME` env var appropriately.  Also [send me a bug report](https://github.com/MaulingMonkey/jerk/issues/new) if you installed it to a default location, so I can add it to the discovery list.
