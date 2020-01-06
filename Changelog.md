@@ -1,3 +1,7 @@
+# 0.2.0 (not yet released)
+
+* Replace `jni_test::run_test` fn with macro.  Same params, but passes in information about the `.jar` to load under the hood.
+
 # 0.1.6
 
 * AdoptOpenJDK discovery support
