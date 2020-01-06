@@ -1,4 +1,4 @@
-# 0.2.0 (not yet released)
+# 0.2.0
 
 * Replace `jni_test::run_test` fn with macro.  Same params, but passes in information about the `.jar` to load under the hood.
 
